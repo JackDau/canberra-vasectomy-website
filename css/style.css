@@ -1412,3 +1412,12 @@ header.desktop.header-bottom nav ul li {
 @media (min-width: 705px) and (max-width: 768px) {
 	.content--white, .content--green, .content--white-ex {margin-left: auto!important;margin-right: auto!important;}
 }
+
+.holiday-notice {
+	background-color: #fff8e1;
+	border: 1px solid #f0d27a;
+	border-left: 5px solid #e0a800;
+	padding: 15px 20px;
+	margin: 0 0 30px 0;
+	text-align: center;
+}
